@@ -1,0 +1,23 @@
+{
+  "scene_id": "scene-07",
+  "title": "The Sleeping Giant Revealed",
+  "duration_seconds": 9.5,
+  "setting": "The Edge of the Great Mossy Crater",
+  "visual_style": "Whimsical, stylized 3D animation with a soft, tactile paper-craft texture. Warm sunbeams filter through towering, oversized ferns, casting gentle shadows. The color palette features rich forest greens, deep earth tones, and the bright, contrasting colors of the character outfits.",
+  "camera_directions": "Starts with a wide, high-angle shot looking down at Novi, Tavi, and Brix standing on the lip of a colossal, circular depression. The camera smoothly tracks forward and tilts down, focusing on a massive, moss-covered hill in the center that gently rises and falls with a rhythmic breathing motion.",
+  "action_summary": "Novi, Tavi, and Brix peer into the crater with wide eyes. The giant 'mound' in the center shifts slightly, revealing it is actually a massive, peaceful creature covered in ancient moss and colorful wildflowers. Brix nervously steps back, holding his wrench like a shield, while Tavi adjusts his gold glasses in sheer wonder. Novi looks excited rather than scared.",
+  "dialogue": [
+    {
+      "character": "Brix",
+      "line": "Uh, guys? I don't think that's a hill... hills don't usually snore!"
+    },
+    {
+      "character": "Tavi",
+      "line": "Fascinating! It is a slumbering Moss-Backed Titan. It seems to have chosen our path for a nap."
+    },
+    {
+      "character": "Novi",
+      "line": "We have to find a way to wake him up gently, or Wander Borough will be stuck forever!"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "scene_id": "scene-09",
+  "title": "The Source of the Footprints",
+  "description": "Novi, Tavi, and Brix reach the top of a grassy ridge and finally discover the source of the massive footprints: a giant, peaceful stone-shelled creature taking a nap.",
+  "characters_present": [
+    "Novi",
+    "Tavi",
+    "Brix"
+  ],
+  "visual_style": "Charming, vibrant papercraft aesthetic with soft, warm sunlight filtering through giant clover plants. The contrast in scale between the tiny heroes and the massive, friendly creature is emphasized with soft focus on the background.",
+  "camera_directions": "Starts with a low-angle medium shot tracking the three characters as they scramble up the green ridge. As they peak over, the camera tilts up and pans right, revealing a wide shot of the massive, gently breathing stone-shelled creature in the valley below. Cuts back to a close-up of the trio reacting in awe.",
+  "action_summary": "Novi climbs up first, gasping in wonder and pointing. Tavi joins her, pushing up his round gold glasses and eagerly writing in his journal. Brix climbs up last, panting, and looks up in wide-eyed relief, hugging his wrench tightly as they gaze at the sleeping giant.",
+  "dialogue": [
+    {
+      "character": "Novi",
+      "line": "Look! There it is... it's not a monster at all, just a giant sleepyhead!"
+    },
+    {
+      "character": "Tavi",
+      "line": "Incredible! A rare Pebble-Backed Behemoth. And it is completely harmless while hibernating."
+    },
+    {
+      "character": "Brix",
+      "line": "Phew! As long as it doesn't roll over in its sleep, my wrench and I are happy!"
+    }
+  ],
+  "audio_sfx": "A low, rhythmic, gentle rumbling sound of the giant creature snoring softly, accompanied by a light, whimsical orchestral woodwind track and the rustle of leaves.",
+  "duration_seconds": 9.5
+}

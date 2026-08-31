@@ -1,0 +1,26 @@
+{
+  "scene_id": "scene-02",
+  "title": "The Edge of the Crater",
+  "duration_seconds": 9.5,
+  "setting": "The grassy plains just outside the halted mobile city of Wander Borough",
+  "visual_style": "Vibrant, stylized 3D animation with soft textures and warm, sunny lighting. The landscape features giant blades of grass, making the characters feel incredibly small.",
+  "camera_directions": "Starts as a medium shot of the mobile city's wooden ramp lowering. The camera dollies back and tilts up dramatically to reveal the characters standing at the precipice of a colossal, shadow-filled footprint crater that dwarfs them completely.",
+  "action_summary": "Novi, Tavi, and Brix exit the safety of Wander Borough. They approach the rim of a massive, footprint-shaped depression in the earth, reacting with a mixture of awe and comical nervousness.",
+  "dialogue_and_actions": [
+    {
+      "character": "Novi",
+      "action": "Novi runs eagerly down the ramp, her bright orange scarf trailing behind her. She stops right at the edge of the massive dirt ridge, looking down with sparkling, curious eyes.",
+      "dialogue": "Wow! It's even bigger up close! It's like a whole valley!"
+    },
+    {
+      "character": "Brix",
+      "action": "Brix slides down the ramp on his belly, clutching his wrench tightly. He stops just behind Novi, shivering slightly as he peers over the edge.",
+      "dialogue": "Double yikes! If that's just one toe, I think we're gonna need a bigger wrench!"
+    },
+    {
+      "character": "Tavi",
+      "action": "Tavi flies down from the city's roof, landing gently on Novi's shoulder. He adjusts his gold glasses with a wingtip, studying the texture of the soil inside the depression.",
+      "dialogue": "The soil compression is fresh. Whatever made this was here very recently, and it is moving north."
+    }
+  ]
+}

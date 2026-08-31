@@ -1,0 +1,89 @@
+{
+  "title": "The Mystery of the Giant Footprints",
+  "target_age": "6-9 years old",
+  "premise": "When the tiny mobile city of Wander Borough is forced to halt by colossal, crater-like depressions in the soil, Novi, Tavi, and Brix venture out to solve the mystery of what giant creature made them, and how to safely guide their city around it.",
+  "characters": [
+    {
+      "name": "Novi",
+      "role": "Explorer",
+      "description": "Brave and curious teal-colored adventurer wearing a green outfit and a bright orange scarf."
+    },
+    {
+      "name": "Tavi",
+      "role": "Thinker & Clue Finder",
+      "description": "Highly intelligent lavender owl sporting round gold glasses and a neat purple coat."
+    },
+    {
+      "name": "Brix",
+      "role": "Builder & Comic Relief",
+      "description": "Friendly orange-brown beaver wearing blue overalls, blue goggles on his head, and carrying his trusty wrench."
+    }
+  ],
+  "story_arc": {
+    "beginning": "Wander Borough comes to a sudden halt at the edge of a massive muddy canyon. Novi, Tavi, and Brix go down to investigate and discover the canyon is actually a single, massive footprint.",
+    "middle": "The trio tracks the footprints through a forest of giant clover blades. Tavi finds giant yellow fuzz clues, while Brix awkwardly navigates the muddy terrain. Suddenly, heavy vibrations shake the ground, indicating the giant creature is returning.",
+    "ending": "The 'monster' is revealed to be a giant, playful golden retriever puppy looking for its lost tennis ball. By working together, the team uses a dandelion catapult to roll the ball away, directing the puppy safely past Wander Borough."
+  },
+  "viewer_interaction_moments": [
+    "Tavi looks at the screen and asks the viewers to help him count the toes on the giant footprint: 'One, two, three, four!'",
+    "Novi asks the audience to point out where the rustling sound in the giant grass is coming from.",
+    "Brix asks the viewers to help him whistle loudly to get the giant puppy's attention."
+  ],
+  "scene_list": [
+    {
+      "scene_number": 1,
+      "setting": "Wander Borough Deck",
+      "description": "The tiny, wheel-bound city of Wander Borough rolls smoothly through giant blades of grass until a massive tremor shakes the screen and the city screeches to a stop."
+    },
+    {
+      "scene_number": 2,
+      "setting": "Edge of the Footprint",
+      "description": "Novi, Tavi, and Brix look over the edge of a massive, deep muddy pit. Tavi adjusts his gold glasses and identifies it as a giant footprint."
+    },
+    {
+      "scene_number": 3,
+      "setting": "Inside the Footprint",
+      "description": "The trio descends. Novi spots a giant piece of yellow, glowing fuzz. Tavi examines it, noting it belongs to a fuzzy creature."
+    },
+    {
+      "scene_number": 4,
+      "setting": "Muddy Path",
+      "description": "Brix tries to leap over a mud puddle using his wrench as a vaulting pole, but slips and faceplants comically into the mud."
+    },
+    {
+      "scene_number": 5,
+      "setting": "Clover Forest",
+      "description": "The ground begins to shake rhythmically. 'Thump... thump... thump...' A huge shadow stretches over the clover forest."
+    },
+    {
+      "scene_number": 6,
+      "setting": "The Clearing",
+      "description": "A giant wet nose and two floppy ears peek through the clover. A massive Golden Retriever puppy appears, sniffing around eagerly."
+    },
+    {
+      "scene_number": 7,
+      "setting": "Near the City Gates",
+      "description": "The puppy spots Wander Borough's bright dome and thinks it is a toy, getting ready to pounce."
+    },
+    {
+      "scene_number": 8,
+      "setting": "Dandelion Patch",
+      "description": "Brix quickly constructs a makeshift catapult out of a bent dandelion stem and his wrench, loading it with a giant yellow tennis ball found nearby."
+    },
+    {
+      "scene_number": 9,
+      "setting": "The Launch",
+      "description": "Novi cuts the vine holding the dandelion back. The giant tennis ball launches high into the air, bouncing away from the city."
+    },
+    {
+      "scene_number": 10,
+      "setting": "The Chase",
+      "description": "The puppy barks happily, turning around to chase after the bouncing yellow ball, safely leaving Wander Borough behind."
+    },
+    {
+      "scene_number": 11,
+      "setting": "Wander Borough Deck",
+      "description": "The trio stands on the deck, waving goodbye to the puppy. Wander Borough starts up its engines and safely rolls forward into a new adventure."
+    }
+  ]
+}

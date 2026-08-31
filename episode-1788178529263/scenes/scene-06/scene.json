@@ -1,0 +1,43 @@
+{
+  "scene_id": "scene-06",
+  "title": "The Gentle Giant Revealed",
+  "duration_seconds": 9,
+  "setting": "The Edge of the Misty Valley",
+  "characters_present": [
+    "Novi",
+    "Tavi",
+    "Brix"
+  ],
+  "visual_style": "Charming, vibrant paper-craft aesthetic with soft, golden sunlight filtering through giant, colorful forest canopy. The scale is emphasized with tiny characters contrasting against massive, soft-textured mossy elements.",
+  "camera_directions": "We start on a low-angle medium shot tracking the trio as they crest a grassy hill. The camera slowly pans up and tilts upward, revealing a towering, gentle moss-covered creature peacefully eating berries from a high canopy in the background.",
+  "action_summary": "Novi rushes to the top of the hill and points in amazement. Tavi steps up beside her, adjusting his gold glasses with a look of awe. Brix joins them, dropping his wrench in surprise as they all gaze up at the giant, friendly creature.",
+  "script_elements": [
+    {
+      "type": "action",
+      "description": "Novi leaps onto a mossy rock at the crest of the hill, her orange scarf waving, and points excitedly into the valley."
+    },
+    {
+      "type": "dialogue",
+      "character": "Novi",
+      "line": "Look, look! The giant footprints end right here!"
+    },
+    {
+      "type": "action",
+      "description": "Tavi flutters up next to her, adjusting his round gold glasses. His eyes widen behind the lenses."
+    },
+    {
+      "type": "dialogue",
+      "character": "Tavi",
+      "line": "Incredible! It's not a monster at all, but a Colossal Moss-Goliath!"
+    },
+    {
+      "type": "action",
+      "description": "Brix trudges up, his wrench slipping slightly from his hand as he looks up, his jaw dropping in sheer amazement."
+    },
+    {
+      "type": "dialogue",
+      "character": "Brix",
+      "line": "Holy sprocket... that is one big, fluffy neighbor!"
+    }
+  ]
+}

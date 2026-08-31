@@ -1,0 +1,27 @@
+{
+  "scene_id": "scene-10",
+  "title": "The Gentle Giant Revealed",
+  "duration_seconds": 9.5,
+  "visual_style": "Vibrant and warm storybook aesthetic with soft, hand-drawn textures. Sunlight filters through the canopy of towering ancient trees, casting a golden glow over the lush green forest floor.",
+  "camera_directions": "Starts with a dramatic low-angle shot behind Novi, Tavi, and Brix, looking up to emphasize the immense scale of the creature. The camera slowly pans upward, revealing the creature's gentle face, then gently pulls back to frame the friendly interaction between the tiny heroes and the colossus.",
+  "action_summary": "Novi points upward with a bright smile, her orange scarf fluttering. Tavi adjusts his gold glasses, looking relieved and fascinated. Brix rests his wrench on his shoulder, waving cheerfully at the colossal, moss-covered creature who peers down at them with big, friendly eyes and a warm, slow smile.",
+  "characters_present": [
+    "Novi",
+    "Tavi",
+    "Brix"
+  ],
+  "dialogue": [
+    {
+      "character": "Novi",
+      "line": "Look! It's not a monster at all... it's a giant, gentle Moss-Beast!"
+    },
+    {
+      "character": "Tavi",
+      "line": "Fascinating! It appears he was making those deep craters just trying to avoid stepping on these tiny flower patches."
+    },
+    {
+      "character": "Brix",
+      "line": "Aw, he's just a big softie! Don't worry, big guy, we'll help guide you and Wander Borough safely around!"
+    }
+  ]
+}

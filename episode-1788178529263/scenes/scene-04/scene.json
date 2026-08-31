@@ -1,0 +1,30 @@
+{
+  "scene_id": "scene-04",
+  "title": "The Edge of the Giant Crater",
+  "duration_seconds": 9.5,
+  "previous_scene_id": "scene-03",
+  "characters_present": [
+    "Novi",
+    "Tavi",
+    "Brix"
+  ],
+  "visual_description": "The scene is set on the rim of a colossal, crater-like footprint in the soft, rich brown forest soil. The scale is immense, with the curved wall of the footprint dropping down like a miniature cliffside. Lush green ferns and small glowing mushrooms dot the rim. In the background, the tiny, whimsical houses of Wander Borough on wheels are parked safely near a cluster of ancient trees.",
+  "camera_directions": "Starts with a high-angle wide shot, emphasizing the tiny size of the characters standing on the edge of the massive footprint. The camera slowly tilts down and tracks forward into a medium-close up of the trio as they analyze the clue.",
+  "action_summary": "Novi stands bravely at the edge, looking down with wide, excited eyes. Tavi holds a tiny glowing magnifying glass, examining the soil texture and taking notes on a leaf-scroll. Brix taps the edge of the crater with his oversized wrench, looking both confused and slightly nervous as the ground crumbles slightly under his foot.",
+  "dialogue": [
+    {
+      "character": "Novi",
+      "line": "Wow... it's even bigger up close! Whatever made this must be as tall as the Great Canopy Trees!"
+    },
+    {
+      "character": "Tavi",
+      "line": "Fascinating! The soil compression suggests an incredibly heavy, bi-pedal creature. Look at the distinct ridge here."
+    },
+    {
+      "character": "Brix",
+      "line": "And look at my wrench! It's covered in mud already! How are we gonna build a bridge over *that*?"
+    }
+  ],
+  "sound_effects": "Soft wind rustling through the trees, a low ambient hum of the forest, the squish of muddy soil, and a comical 'squeak-creak' as Brix taps the dirt with his wrench.",
+  "music_cue": "Curious and slightly mysterious orchestral woodwinds, transitioning into a light, whimsical investigative theme with pizzicato strings."
+}

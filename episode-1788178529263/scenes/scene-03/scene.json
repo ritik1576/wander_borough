@@ -1,0 +1,28 @@
+{
+  "scene_id": "scene-03",
+  "title": "Investigating the Crater",
+  "duration_seconds": 9.5,
+  "setting": "The muddy plains outside Wander Borough, inside a massive, crater-like footprint.",
+  "visual_style": "Bright, whimsical, and textured 2D animation. Warm, soft-focus background with vibrant characters: Novi in teal and orange, Tavi in lavender and purple, and Brix in earthy orange-brown and blue. The footprint looks like a giant, soft-edged bowl in the green-brown soil.",
+  "camera_directions": "Starts with an extreme wide high-angle shot to show how tiny the three characters are inside the massive depression. Slowly pans down and punches in to a medium shot as Tavi kneels to inspect the dirt, tracking over to Brix who is struggling at the edge of the footprint.",
+  "action_summary": "Novi stands at the rim of the footprint, shielding her eyes and looking toward the horizon. Tavi hops down into the center, peer-testing the soil with a large golden magnifying glass. Brix tries to scale the steep mud wall of the footprint, his wrench slipping as he slides back down with a comical squeak.",
+  "characters_present": [
+    "Novi",
+    "Tavi",
+    "Brix"
+  ],
+  "dialogue": [
+    {
+      "character": "Novi",
+      "line": "Look at the size of this! Whatever made it must be as big as our whole town square!"
+    },
+    {
+      "character": "Tavi",
+      "line": "Indeed. The soil density indicates a creature of immense mass, yet the edges are remarkably gentle."
+    },
+    {
+      "character": "Brix",
+      "line": "Whoa-ooph! And extremely slippery! My tape measure isn't even long enough to map this heel!"
+    }
+  ]
+}

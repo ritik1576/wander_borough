@@ -1,0 +1,24 @@
+{
+  "scene_id": "scene-01",
+  "scene_number": 1,
+  "purpose": "Establish the scale of Wander Borough traveling through the garden before it stops at a mysterious animal footprint.",
+  "setting": "The Edge of the Great Garden",
+  "visual_style": "Bright, colorful, and highly detailed 3D animation. The scale is massive: tiny Wander Borough chugs alongside towering blades of grass, oversized leaves and colorful garden flowers.",
+  "camera_directions": "The scene begins with a wide, sweeping shot showing the tiny mobile city of Wander Borough traveling slowly through a forest of giant clover. The camera pans down to the wooden observation deck where Novi, Tavi, and Brix are standing. As the city suddenly screeches to a halt, the camera jolts forward, then tilts over the deck railing to look down into one enormous, clearly defined three-toed animal footprint pressed into the soft soil, with a large central pad and three rounded toe impressions.",
+  "action_summary": "Wander Borough chugs along peacefully. Novi, Tavi, and Brix stand at the railing, enjoying the breeze. Suddenly, the city's brakes squeal and they all jolt forward. Tavi adjusts her glasses as she peers over the edge alongside her friends. They look down in amazement at a large natural animal footprint in the dirt.",
+  "duration_seconds": 9.5,
+  "dialogue": [
+    {
+      "character": "Novi",
+      "line": "Wander Borough is rolling smooth today!"
+    },
+    {
+      "character": "Brix",
+      "line": "Whoa! Hold on to your goggles!"
+    },
+    {
+      "character": "Tavi",
+      "line": "Look down there. The ground drops way, way down."
+    }
+  ]
+}

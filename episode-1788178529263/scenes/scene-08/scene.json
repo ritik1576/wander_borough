@@ -1,0 +1,23 @@
+{
+  "scene_id": "scene-08",
+  "previous_scene_id": "scene-07",
+  "setting": "The Edge of the Giant Clearing",
+  "duration_seconds": 9.5,
+  "visual_style": "A bright, soft-lit forest clearing surrounded by massive redwood trees. Golden afternoon sunlight filters through the canopy, creating a warm, magical atmosphere. The art style is whimsical with vibrant pastel tones, featuring rich forest greens, warm bark textures, and the soft teal, lavender, and orange-brown of the characters.",
+  "camera_directions": "The scene opens with a low-angle medium shot focusing on Novi, Tavi, and Brix as they gently push aside giant ferns. The camera then slowly tilts up and pans right to reveal a colossal, mossy stone giant sleeping peacefully in the clearing, keeping the scale contrast striking.",
+  "action_summary": "Novi, Tavi, and Brix peek through the foliage and look up in sheer amazement. They find the source of the craters: a giant, gentle stone golem sleeping soundly with a tiny yellow flower cradled safely in its massive hand. Brix smiles and taps his wrench in relief, while Tavi points to a clear path flanking the sleeping giant.",
+  "dialogue": [
+    {
+      "character": "Novi",
+      "line": "Look! It's the giant... and he's not scary at all, he's just taking a peaceful nap!"
+    },
+    {
+      "character": "Brix",
+      "line": "Phew! His feet are the size of our houses, but he looks as gentle as a ladybug."
+    },
+    {
+      "character": "Tavi",
+      "line": "Indeed. If we steer Wander Borough slightly to the east, we can easily bypass him without disturbing his slumber."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "scene_id": "scene-05",
+  "previous_scene_id": "scene-04",
+  "duration_seconds": 9.5,
+  "setting": "Inside a massive footprint crater on the grassy plains",
+  "characters_present": [
+    "Novi",
+    "Tavi",
+    "Brix"
+  ],
+  "visual_style": "Vibrant and whimsical 2D animation with rich, organic textures and a soft, warm color palette.",
+  "camera_directions": "Starts as a high-angle wide shot establishing the enormous scale of the footprint, then smoothly cranes down into a medium group shot of the trio.",
+  "action_summary": "Inside the giant footprint, Tavi examines a patch of glowing blue moss on a broken root. He identifies it, solving the mystery of the giant creature. Novi and Brix react with relief and focus on the next step.",
+  "dialogue": [
+    {
+      "character": "Tavi",
+      "line": "Fascinating! This glowing moss only grows on the shell of the Great Redwood Tortoise!"
+    },
+    {
+      "character": "Novi",
+      "line": "A tortoise? That means it's not a monster, just a very big, very slow neighbor!"
+    },
+    {
+      "character": "Brix",
+      "line": "And a heavy one! We'd better guide the city safely around its path!"
+    }
+  ]
+}

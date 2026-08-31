@@ -1,0 +1,24 @@
+{
+  "scene_number": 11,
+  "title": "A Safe Detour",
+  "duration_seconds": 9.5,
+  "setting": "A grassy ridge overlooking the muddy valley and the giant crater-like footprints.",
+  "visual_style": "Bright, whimsical 2D animation with soft, warm lighting. The miniature mobile city of Wander Borough—a charming cluster of colorful buildings on giant, slow-turning wooden wheels—is visible in the background, carefully steering along a path lined with glowing marker flags.",
+  "camera_directions": "Starts with a wide, cinematic tracking shot following Wander Borough as it safely bypasses the giant footprints. The camera then pans left to focus on a hilltop close-up of Novi, Tavi, and Brix, capturing their triumphant expressions.",
+  "action_summary": "Novi waves her bright orange scarf in celebration as she watches the mobile city roll safely past the hazard. Tavi adjusts his gold glasses with a satisfied nod, holding up a map showing their successful detour. Brix happily pumps his wrench in the air, doing a little victory jig.",
+  "dialogue": [
+    {
+      "character": "Novi",
+      "line": "Look! The city is safely around the giant footprints! We did it, guys!"
+    },
+    {
+      "character": "Tavi",
+      "line": "A mathematically perfect detour. Our investigation saved the day!"
+    },
+    {
+      "character": "Brix",
+      "line": "And best of all, no giant monsters stepped on my favorite wrench! Victory dance time!"
+    }
+  ],
+  "scene_id": "scene-11"
+}

@@ -1,0 +1,42 @@
+SCENE PURPOSE:
+Establish the scale of Wander Borough traveling through the garden before it stops at a mysterious animal footprint.
+
+CHARACTER CONSISTENCY:
+- Novi is a teal explorer character in a green explorer outfit with an orange scarf and brown backpack.
+- Tavi is a lavender/purple owl character with round gold glasses, a purple coat, and a teal feather accessory. She carries a notebook and pencil.
+- Brix is an orange/brown beaver-like character in blue overalls with blue goggles on top of his head, a brown tool belt, a wrench, and a large beaver tail.
+
+ACTION:
+Wander Borough chugs along peacefully. Novi, Tavi, and Brix stand at the railing, enjoying the breeze. Suddenly, the city's brakes squeal and they all jolt forward. Tavi adjusts her glasses as she peers over the edge alongside her friends. They look down in amazement at a large natural animal footprint in the dirt.
+
+ENVIRONMENT & LOCATION:
+The Edge of the Great Garden
+Maintain a sense of scale (tiny characters in a gigantic human world).
+
+CAMERA & ANIMATION:
+The scene begins with a wide, sweeping shot showing the tiny mobile city of Wander Borough traveling slowly through a forest of giant clover. The camera pans down to the wooden observation deck where Novi, Tavi, and Brix are standing. As the city suddenly screeches to a halt, the camera jolts forward, then tilts over the deck railing to look down into one enormous, clearly defined three-toed animal footprint pressed into the soft soil, with a large central pad and three rounded toe impressions.
+Bright, colorful, and highly detailed 3D animation. The scale is massive: tiny Wander Borough chugs alongside towering blades of grass, oversized leaves and colorful garden flowers.
+
+DIALOGUE:
+[
+  {
+    "character": "Novi",
+    "line": "Wander Borough is rolling smooth today!"
+  },
+  {
+    "character": "Brix",
+    "line": "Whoa! Hold on to your goggles!"
+  },
+  {
+    "character": "Tavi",
+    "line": "Look down there. The ground drops way, way down."
+  }
+]
+
+NEGATIVE CONSTRAINTS (CRITICAL):
+- Use the uploaded Wander Borough master reference as the authoritative visual reference. Preserve its exact visual identity. Do not redesign, rebuild, recolor, or invent physical details for the city.
+- Never redesign the characters.
+- Never introduce unrequested characters.
+- Never add clothing/accessories not specified.
+- Never change character colors.
+- Brix MUST NOT wear a yellow construction helmet. Keep his blue goggles permanently strapped on top of his head.
